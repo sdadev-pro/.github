@@ -1,4 +1,6 @@
-<img src="https://avatars.githubusercontent.com/u/368204726?v=4" alt="SDA" width="112">
+<p align="center">
+  <img src="./SDA-github-logo.webp" alt="SDA" width="720">
+</p>
 
 # SDA
 
